@@ -19,7 +19,7 @@ class Fortunes(texts.Texts, pics.Pics, commands.Cog):
         default_guild = {
             "texts": [],
             "pics": [],
-            "fileTypes": [".jpg", "jpeg", ".png", ".gif", "gifv"],
+            "fileTypes": [".jpg", "jpeg", ".png", ".gif", "gifv", "webp"],
             "textBag": [],
             "picBag": []
         }
